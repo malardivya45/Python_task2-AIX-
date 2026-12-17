@@ -1,0 +1,95 @@
+PERSONAL DIARY MANAGEMENT SYSTEM
+SAMPLE TERMINAL RUN
+
+1. LOGIN
+
+Welcome to your Personal Diary
+Enter password: diary123
+
+Enter today's date (DD-MM-YYYY): 17-12-2026
+
+2. ADD ENTRY
+
+===== PERSONAL DIARY =====
+1. Write a new entry
+2. View entries
+3. Search by keyword
+4. Delete an entry
+5. Mood summary
+6. Change password
+7. Exit
+
+Choose: 1
+Date: 15-10-2026
+Title: Exam went well
+
+1. Happy
+2. Okay
+3. Sad
+4. Stressed
+5. Excited
+
+Choose mood: 1
+
+Write your entry. Type END to finish.
+The exam was easier than I expected.
+I am happy with my preparation.
+END
+
+Entry saved.
+
+3. VIEW ENTRIES
+
+Choose: 2
+1. One date
+2. Between two dates
+3. All entries
+
+Choose: 3
+
+Showing diary entries:
+15-10-2026 [Happy] Exam went well
+
+4. SEARCH ENTRIES
+
+Choose: 3
+Search keyword: exam
+
+Found 1 entries:
+15-10-2026 [Happy] Exam went well
+The exam was easier than I expected.
+
+5. DELETE ENTRY
+
+Choose: 4
+
+Entry number to delete (0 to cancel): 1
+
+Delete this entry? (y/n): n
+Delete cancelled.
+
+6. MOOD SUMMARY
+
+Choose: 5
+
+Mood summary:
+Happy 1
+Okay 0
+Sad 0
+Stressed 0
+Excited 0
+
+7. CHANGE PASSWORD
+
+Choose: 6
+Current password: diary123
+New password: diary456
+Confirm password: diary456
+New shift (1-25): 4
+
+Password changed and entries re-encoded.
+
+8. EXIT
+
+Choose: 7
+Goodbye!
